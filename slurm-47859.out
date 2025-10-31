@@ -1,0 +1,3449 @@
+Wed Oct 29 00:14:56 2025       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 525.116.03   Driver Version: 525.116.03   CUDA Version: 12.0     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA GeForce ...  On   | 00000000:86:00.0 Off |                  Off |
+| 58%   42C    P8    27W / 400W |      0MiB / 24564MiB |      0%      Default |
+|                               |                      |                  N/A |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                                  |
+|  GPU   GI   CI        PID   Type   Process name                  GPU Memory |
+|        ID   ID                                                   Usage      |
+|=============================================================================|
+|  No running processes found                                                 |
++-----------------------------------------------------------------------------+
+# conda environments:
+#
+base                     /home/liuhongyuan/anaconda3
+ChEF                     /home/liuhongyuan/anaconda3/envs/ChEF
+ScienceBeam              /home/liuhongyuan/anaconda3/envs/ScienceBeam
+aib                      /home/liuhongyuan/anaconda3/envs/aib
+huawei_wavelets          /home/liuhongyuan/anaconda3/envs/huawei_wavelets
+int                      /home/liuhongyuan/anaconda3/envs/int
+lamm                     /home/liuhongyuan/anaconda3/envs/lamm
+llama                    /home/liuhongyuan/anaconda3/envs/llama
+llm                      /home/liuhongyuan/anaconda3/envs/llm
+llm_a100                 /home/liuhongyuan/anaconda3/envs/llm_a100
+minigptv                 /home/liuhongyuan/anaconda3/envs/minigptv
+missing                  /home/liuhongyuan/anaconda3/envs/missing
+moemm                    /home/liuhongyuan/anaconda3/envs/moemm
+multifusion              /home/liuhongyuan/anaconda3/envs/multifusion
+multifusion_6            /home/liuhongyuan/anaconda3/envs/multifusion_6
+otter                    /home/liuhongyuan/anaconda3/envs/otter
+py3110                   /home/liuhongyuan/anaconda3/envs/py3110
+spinquant             *  /home/liuhongyuan/anaconda3/envs/spinquant
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.36it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  6.12it/s]
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c7f850>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 43db74ac-736c-404b-b55d-f97eea11e8bd)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c28430>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1fbd6924-82c5-498a-ac38-38986b9e877e)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c7f760>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e324f26c-6ea7-4e88-9181-9717cf1357d8)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c28550>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 973a424b-be6a-4aa1-8cfb-e336c258bd47)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c28460>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: a62b00bc-1900-4f3f-a975-f3e6c989ce7b)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c282e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 5f246115-2ec6-4b20-8c07-00d4a37792c5)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c958e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: b5f2da98-4d41-4954-9279-2103e0f5b097)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c95280>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 58eb95c2-4c1c-4d7f-ade3-52a28e5eb98f)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c95af0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: db5b73c1-cfec-4b17-936b-a97e3819beb5)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c94700>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 6ee0c227-4401-40a4-b3bf-1816410b54f5)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c95b50>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: a2d629a6-a3c8-4251-9905-fc254e34f42a)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c95370>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 65ef36ea-3e71-4850-a9f2-157a0a1f25a1)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c133d0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 51b3d341-6748-42a8-8b98-5006c857b34c)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a006fd60>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c728ae13-3354-4efb-b3de-c1fb606a69cf)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089100>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 74bada2d-aa63-4801-aee0-cd4717e34bb0)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089460>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: edc85a69-2365-497b-a581-a44fbd4ea251)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a00897c0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 6ba1b4db-da1d-41c2-b0d7-d5dfca038f34)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089b20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 61c68386-6755-4e6c-9f2b-4d8b691704b7)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c280a0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 22c5763c-f122-4549-8a8c-37f760249f9e)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c958e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 46b6b787-7726-4eb1-948e-3ebec93b0b4c)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c7f4f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: d00edc27-56f6-4384-a467-b74d8bfe0e4e)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a9c133a0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 8869526d-abf5-4cdb-a886-9bd433cad009)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a006f7f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 7b07ebff-be55-4f28-91ec-801903af246d)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089b20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 5f0634a1-4882-453c-b4f0-0fc7028e3009)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+The attention layers in this model are transitioning from computing the RoPE embeddings internally through `position_ids` (2D tensor with the indexes of the tokens), to using externally computed `position_embeddings` (Tuple of tensors, containing cos and sin). In v4.46 `position_ids` will be removed and `position_embeddings` will be mandatory.
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028edf7d90>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ab3751fc-1dd5-434a-a503-d575a3a967e6)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74070>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 84af872f-4a78-4295-94cb-5131aabfca3a)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb744c0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: f6527c0a-6860-48c0-baf0-3d89cecb9b78)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb747f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e97a6046-a4a0-4767-80c6-90d1d6013c7c)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74b50>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1e2aed15-1cb1-45d6-bbf1-e9624bc3ef23)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74ee0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 2af64dc3-5d56-4a08-be61-d01f7070314d)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b09a0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 3d30c61b-d0d5-4ff3-971f-5cf03c0179dd)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b0d90>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: b72e92cf-6f39-44f0-85ff-63694ac838ab)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74e20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: d1f3e7a7-9907-49d1-be4c-a3d6021e148a)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74a00>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 7640238b-f25a-4e31-aa2b-02869ba910f1)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74310>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: d15bbeea-41e5-4631-b163-c1488c9d133b)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028eb74130>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 7007999f-f851-4a60-93e5-4a198f054212)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b0ac0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 670f8ebc-4cd5-4c57-a299-05c1440a3f71)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b0fa0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c1848767-5c5d-477f-8eeb-520c2c4fd0df)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089a60>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 4171c001-9b8f-45c2-9e6d-616d9898ea31)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf1c0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 524fb85d-a424-45b1-af8f-499900da0a13)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf190>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 4fb028c0-8fda-48ea-bb2a-6f0474fe50ef)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf880>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 9a396314-5d10-451e-8d81-12e8c2c22956)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf730>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: f24ba6be-088c-44dd-a489-076089cb3a8a)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf7f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 0935e6a2-c29c-4424-8a95-39a065dceb0c)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8bf3a0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ec2e59ca-8407-41d3-9fbb-6ff9388f6995)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b0ee0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 69e43f4f-bf6a-4a9e-be98-a568235dfcd5)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f028e8b0940>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 288449e5-8ed7-449a-ac7f-597df85ccfa9)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f02a0089490>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c0692b50-75a7-47c7-a23a-9975d5a938ed)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+Starting ...
+Ready.
+0 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 5.00
+error 49057.7109375
+0 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 29611.423828125
+0 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.27
+error 93.36351013183594
+0 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 1.716761589050293
+0 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.33
+error 594.7147216796875
+0 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.89
+error 542.300048828125
+0 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 13.96
+error 5.887850761413574
+1 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.54
+error 8829.5078125
+1 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.22
+error 10053.623046875
+1 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.23
+error 265.51556396484375
+1 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.23
+error 17.27895736694336
+1 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.85
+error 2189.931884765625
+1 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.84
+error 1865.132568359375
+1 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.74
+error 4258.517578125
+2 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.56
+error 18046.138671875
+2 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.24
+error 22921.505859375
+2 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 2187.298828125
+2 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.26
+error 32.43846130371094
+2 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 5484.7705078125
+2 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 4703.48046875
+2 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.64
+error 99.03353881835938
+3 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.55
+error 35517.4375
+3 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.24
+error 40522.703125
+3 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 6847.486328125
+3 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 51.78759002685547
+3 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.86
+error 11222.755859375
+3 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.85
+error 9422.4052734375
+3 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.69
+error 204.54124450683594
+4 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.56
+error 40651.7734375
+4 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.24
+error 48119.15234375
+4 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.27
+error 7205.5185546875
+4 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 83.04022216796875
+4 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.07
+error 16890.41015625
+4 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 13156.6357421875
+4 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.71
+error 384.23956298828125
+5 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.55
+error 40056.984375
+5 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 50578.8515625
+5 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.27
+error 8631.7529296875
+5 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 155.75958251953125
+5 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 21329.98046875
+5 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 16322.349609375
+5 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.70
+error 589.4891357421875
+6 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.56
+error 54048.46875
+6 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.25
+error 57115.015625
+6 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.26
+error 12245.6484375
+6 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 221.9939422607422
+6 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.93
+error 27650.947265625
+6 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.06
+error 20189.22265625
+6 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.91
+error 858.0166625976562
+7 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.75
+error 57183.2109375
+7 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 60077.78125
+7 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 13816.732421875
+7 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.28
+error 280.5804138183594
+7 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 32583.9375
+7 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 23842.77734375
+7 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.76
+error 1125.289794921875
+8 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.57
+error 60609.1953125
+8 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.24
+error 66952.46875
+8 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.23
+error 14542.47265625
+8 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 432.17138671875
+8 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.97
+error 34177.9921875
+8 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 26258.021484375
+8 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.68
+error 1349.6048583984375
+9 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.66
+error 61678.109375
+9 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.28
+error 72921.859375
+9 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.27
+error 16196.078125
+9 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 631.9097900390625
+9 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.06
+error 36441.8125
+9 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.01
+error 28851.427734375
+9 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.66
+error 1657.583740234375
+10 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.61
+error 64551.86328125
+10 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 78094.6875
+10 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 17619.8671875
+10 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.28
+error 805.1419677734375
+10 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.93
+error 38625.9375
+10 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 31000.3359375
+10 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.70
+error 1815.93505859375
+11 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.62
+error 68286.1171875
+11 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 76394.984375
+11 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 22282.23828125
+11 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 761.5115966796875
+11 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 40679.4296875
+11 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 33725.01171875
+11 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.76
+error 2021.204345703125
+12 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.80
+error 68965.90625
+12 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 82996.0
+12 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 22350.6953125
+12 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 827.4452514648438
+12 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 42239.60546875
+12 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 36333.8671875
+12 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.75
+error 2299.6640625
+13 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.65
+error 70457.234375
+13 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 82287.25
+13 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 23894.4140625
+13 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 1005.33642578125
+13 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.97
+error 43612.03125
+13 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 38557.11328125
+13 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.72
+error 2803.97802734375
+14 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.64
+error 70641.109375
+14 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 90016.7890625
+14 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 24021.96484375
+14 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 1244.7061767578125
+14 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.12
+error 47750.00390625
+14 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 42630.48828125
+14 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.78
+error 3357.484130859375
+15 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.65
+error 70989.59375
+15 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 86831.546875
+15 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 25162.1640625
+15 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 1275.084228515625
+15 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.99
+error 51657.73828125
+15 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 46052.76171875
+15 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.76
+error 4063.99169921875
+16 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.66
+error 72759.1171875
+16 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 93815.140625
+16 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 27888.54296875
+16 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 1500.16650390625
+16 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.98
+error 55903.48046875
+16 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 49481.1484375
+16 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.75
+error 5111.6650390625
+17 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.80
+error 70486.734375
+17 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 86609.8125
+17 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.36
+error 28296.32421875
+17 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.36
+error 1123.66650390625
+17 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 63854.0703125
+17 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.98
+error 55300.72265625
+17 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.75
+error 5793.9814453125
+18 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.65
+error 76277.734375
+18 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.37
+error 89017.9375
+18 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.36
+error 35254.19140625
+18 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 1233.6563720703125
+18 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 72260.4453125
+18 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.03
+error 61266.48046875
+18 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.66
+error 6905.515625
+19 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.69
+error 76059.3125
+19 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 95707.796875
+19 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 35512.53125
+19 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 1272.364501953125
+19 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.12
+error 77889.015625
+19 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.97
+error 66141.6015625
+19 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.71
+error 7804.0029296875
+20 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.66
+error 79576.21875
+20 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 97110.4140625
+20 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 37113.625
+20 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.38
+error 1422.5625
+20 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.98
+error 82520.8828125
+20 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.01
+error 69755.6015625
+20 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.75
+error 9283.1171875
+21 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.65
+error 83845.59375
+21 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.37
+error 98180.9609375
+21 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 44186.0859375
+21 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 1357.8060302734375
+21 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 91183.21875
+21 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.06
+error 76193.9140625
+21 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.69
+error 10426.7958984375
+22 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.81
+error 90790.421875
+22 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.33
+error 103716.59375
+22 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 46485.3203125
+22 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 2035.735107421875
+22 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.05
+error 99064.8203125
+22 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 81897.625
+22 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.78
+error 11872.330078125
+23 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.63
+error 98952.84375
+23 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 106748.6875
+23 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 58531.76171875
+23 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 2102.53125
+23 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.89
+error 107509.234375
+23 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 90446.0
+23 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.65
+error 13325.9287109375
+24 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.64
+error 95502.421875
+24 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 111279.1953125
+24 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 57211.1328125
+24 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 2295.768310546875
+24 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.08
+error 116557.5625
+24 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 97931.21875
+24 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.66
+error 14430.328125
+25 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.58
+error 109800.4140625
+25 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 118034.5703125
+25 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 73102.59375
+25 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 2371.454833984375
+25 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 125335.328125
+25 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 105423.5078125
+25 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.70
+error 16045.80078125
+26 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.62
+error 104078.703125
+26 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 117877.546875
+26 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 72185.71875
+26 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 3565.00341796875
+26 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 137702.875
+26 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 114712.9375
+26 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.68
+error 18129.673828125
+27 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.77
+error 110959.953125
+27 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 116530.1015625
+27 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 76166.09375
+27 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 3712.99658203125
+27 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 149770.34375
+27 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 124768.03125
+27 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.68
+error 20904.7890625
+28 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.63
+error 110046.859375
+28 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.34
+error 116136.9609375
+28 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.29
+error 84694.5703125
+28 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 4875.970703125
+28 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 156615.40625
+28 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.96
+error 133239.1875
+28 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.69
+error 24697.671875
+29 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.63
+error 99866.015625
+29 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 109175.515625
+29 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.30
+error 79900.09375
+29 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 5199.9140625
+29 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 9.08
+error 161098.5625
+29 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 137635.5
+29 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.70
+error 29448.8359375
+30 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.62
+error 101783.5625
+30 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 106106.953125
+30 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 85846.7109375
+30 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 5506.84423828125
+30 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.91
+error 166831.78125
+30 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.94
+error 140466.203125
+30 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.70
+error 45533.78125
+31 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.64
+error 72986.9765625
+31 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.36
+error 82499.84375
+31 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.32
+error 47656.9609375
+31 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.31
+error 7460.4873046875
+31 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.92
+error 141627.921875
+31 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 8.95
+error 120697.09375
+31 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 11.68
+error 90307.171875
+1659.0525796413422
+wikitext2
+Evaluating ...
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+7.418673038482666
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.33it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.03it/s]
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe42d8e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: b9a1c9d6-ea92-454a-bee4-33c4283124ad)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3d5430>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1dc0880c-b6bc-4ba1-b832-099f14a92808)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe42d8b0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ff4061ed-4740-447f-828d-205c56654afa)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3d5550>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c7b016b3-725b-4530-a8ff-4f31024a4b14)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3d5460>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 678c89cb-6187-4065-a28e-62f92626d3bd)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3d52e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 04b39523-0a51-4e69-9970-771b5762fa89)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe43eac0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c6274c7e-27d1-4cd6-aea7-486df88518cd)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe43e1f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: cf8af4ed-8b45-4f93-ae98-ce51fd157561)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe43e4c0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: bc7cf17f-c031-466e-af77-1c56c44d9af9)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe441820>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 6e619fe9-ab5d-4d2e-bc24-1f92d1113b34)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe43eb20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c3729e6f-7be7-4aeb-943d-2bbafc922640)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe43e2b0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 63630995-d7a7-4b29-914f-ab4307b14424)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3c1370>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 31b21a4b-771d-4d75-b863-58334a1edf20)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf4821d30>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 6c28ca25-9e9f-49a7-8585-494882ad08d4)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf483b0d0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1d35e08b-be20-4c4a-b763-1213aa67839f)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf483b430>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 2cf2c0c4-e881-49ea-804e-8bcc6ec4036e)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3c1250>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ac90b6d0-46bf-4ec3-8498-d2dab593c344)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3c1550>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 17cb200d-0f7c-404e-8bac-3e81a8b365f1)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf483b070>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: a8190e4d-023e-46d3-923e-4e60c6515ab8)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf483b970>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c28765b2-bd51-410b-93f8-c0312c9eb9d0)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf483bcd0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 192b50c6-fc00-4ab7-a78a-84959377adbf)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf4849040>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 7d8512da-2b56-489e-ac43-ef6308284d69)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf48493d0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ba30af97-11c2-4930-b680-5e2e779f1512)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf4849730>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: da19fa96-b861-4521-a5dd-60a7f0cdf2da)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+The attention layers in this model are transitioning from computing the RoPE embeddings internally through `position_ids` (2D tensor with the indexes of the tokens), to using externally computed `position_embeddings` (Tuple of tensors, containing cos and sin). In v4.46 `position_ids` will be removed and `position_embeddings` will be mandatory.
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce40bee20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1162c162-8fe4-48bc-97c8-9f0cc012a3b8)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce40befa0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e78359f1-880f-415c-8cfd-611c355e8927)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3ace490>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: f14928e0-3261-4c7c-9ed4-6d1c838658ab)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3ace790>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e9c89c73-ba2d-480e-b047-134facef06c4)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3aceb20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: a01123bd-9265-4aeb-99a6-91b742d03372)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3aceeb0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 60740675-99e2-45a7-8533-a4efaaa7d5d2)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce37ef970>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 90e99846-9a73-499d-9a54-c20b02b41a29)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe7536d0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 58ce9a58-dadd-401d-9606-d4fd8ef005cb)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf4849d00>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: d1249148-1d04-4d7e-9e13-c0663b843e99)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3aceeb0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 87bccad8-9369-4b0e-ae4a-2578e9ee5cb9)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3aceb20>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 0c7d2449-e787-4593-a1b1-04edb742fe1b)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3ace790>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 72cf766e-3d6e-46be-b266-35e4d5bb9614)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce37ef0a0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: fe64da83-ac26-4eb6-953d-9fb8718cb556)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cfe3d52e0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: f55fd2f8-1ab2-47bb-b0f3-89580d2861ba)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce40beac0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 1dd7378f-9f35-473e-ad10-0a27b8444111)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce38111f0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ce3fc47b-1afd-435a-a04c-7b91871926bb)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3811550>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 45deba5d-c0f7-473a-90a6-2cde91139e88)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/main/README.md (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce38118b0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: caa80e5b-8342-4aae-8207-4e7c9c737861)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/main/README.md
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3801790>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 07a5898f-2a1e-4207-a2c1-7bd8b15f6850)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3811850>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 54e80532-b30b-49a1-bc4d-3acc6fa72cd0)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce3811580>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: b6d60bec-f644-4f29-873d-9efee62f50be)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce38111c0>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 83e50361-87c8-4bc8-a2b9-90fd3f050eff)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1cf4849970>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e268391c-5f62-4e96-b9a5-b0db9b5aa071)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'hf-mirror.com\', port=443): Max retries exceeded with url: /datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f1ce37eff70>: Failed to resolve \'hf-mirror.com\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: f4efce2e-d529-42da-81fe-9345b87c09f1)')' thrown while requesting HEAD https://hf-mirror.com/datasets/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py
+Using the latest cached version of the dataset since wikitext couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'wikitext-2-raw-v1' at /home/liuhongyuan/.cache/huggingface/datasets/wikitext/wikitext-2-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Sun Aug 17 21:54:54 2025).
+Starting ...
+Ready.
+0 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.16
+error 44576.8046875
+0 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 26673.181640625
+0 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 92.10145568847656
+0 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.42
+error 1.4380018711090088
+0 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.18
+error 579.1051635742188
+0 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.92
+error 532.7393798828125
+0 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 7.45
+error 5.610490798950195
+1 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.68
+error 6896.1162109375
+1 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.37
+error 7894.9921875
+1 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 259.4759521484375
+1 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 16.527273178100586
+1 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 2171.880859375
+1 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.90
+error 1855.8358154296875
+1 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.58
+error 3669.03955078125
+2 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.70
+error 15375.857421875
+2 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 18776.65234375
+2 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.55
+error 2177.71826171875
+2 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 31.615772247314453
+2 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 5483.05419921875
+2 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.90
+error 4711.31005859375
+2 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.54
+error 98.02117919921875
+3 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.69
+error 31222.10546875
+3 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 36002.453125
+3 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 6825.99609375
+3 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.37
+error 54.08258056640625
+3 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 11160.2861328125
+3 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.90
+error 9400.89453125
+3 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.56
+error 204.52444458007812
+4 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.70
+error 34429.6015625
+4 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 40510.90234375
+4 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 7184.3125
+4 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.37
+error 83.67678833007812
+4 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 16666.1328125
+4 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 13054.666015625
+4 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.72
+error 373.3796691894531
+5 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 37572.47265625
+5 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.37
+error 46084.01171875
+5 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 8607.615234375
+5 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.37
+error 153.54330444335938
+5 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 21158.34765625
+5 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 16239.771484375
+5 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.56
+error 565.5910034179688
+6 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.71
+error 50550.11328125
+6 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 53876.0078125
+6 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 12111.8857421875
+6 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 223.78759765625
+6 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 27159.677734375
+6 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 19867.6875
+6 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.59
+error 823.3680419921875
+7 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.71
+error 54576.890625
+7 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 56647.87890625
+7 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 13650.7509765625
+7 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.54
+error 302.9051208496094
+7 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 32024.33203125
+7 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 23497.1796875
+7 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.59
+error 1137.452880859375
+8 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.71
+error 55299.6953125
+8 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 60146.51953125
+8 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 14339.7333984375
+8 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 461.2918701171875
+8 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 33706.890625
+8 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 26034.5703125
+8 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.59
+error 1383.844482421875
+9 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.73
+error 57325.125
+9 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 65807.984375
+9 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 15932.306640625
+9 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 655.8817749023438
+9 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 35859.56640625
+9 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 28528.53125
+9 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.70
+error 1662.716796875
+10 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 60019.76171875
+10 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 71454.71875
+10 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 16618.966796875
+10 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 910.405029296875
+10 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 37834.390625
+10 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 30528.158203125
+10 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.54
+error 1872.257080078125
+11 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 65100.6171875
+11 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 70957.109375
+11 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 21725.7890625
+11 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 843.2880859375
+11 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 40412.765625
+11 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.84
+error 33671.5390625
+11 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.57
+error 2065.08935546875
+12 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.76
+error 66693.7265625
+12 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 77495.3515625
+12 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 21861.73828125
+12 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 945.248291015625
+12 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 42446.828125
+12 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 36696.984375
+12 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.74
+error 2380.9013671875
+13 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.71
+error 67957.984375
+13 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.42
+error 76496.8046875
+13 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 23946.5703125
+13 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 1089.871337890625
+13 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 44073.515625
+13 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 39131.3671875
+13 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.55
+error 2846.150390625
+14 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.71
+error 68179.9296875
+14 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.44
+error 83143.140625
+14 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 23881.57421875
+14 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 1358.36669921875
+14 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 48187.25390625
+14 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 43221.546875
+14 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.59
+error 3396.49462890625
+15 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 66670.875
+15 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 80824.84375
+15 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 25178.23828125
+15 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 1455.5748291015625
+15 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.04
+error 51849.5703125
+15 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 46433.7734375
+15 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.53
+error 4106.60595703125
+16 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.73
+error 68520.421875
+16 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.42
+error 84239.765625
+16 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 28150.31640625
+16 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 1749.960205078125
+16 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 56327.4375
+16 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 50049.015625
+16 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.58
+error 5150.0478515625
+17 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.76
+error 67732.734375
+17 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 80189.265625
+17 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 28667.326171875
+17 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 1328.5166015625
+17 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.90
+error 64620.0234375
+17 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.84
+error 56119.3203125
+17 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.57
+error 5833.755859375
+18 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.88
+error 73010.9921875
+18 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 83425.0625
+18 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 35604.8984375
+18 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 1343.4793701171875
+18 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.89
+error 73383.1640625
+18 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.90
+error 62402.96875
+18 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.54
+error 6986.31298828125
+19 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 72411.3984375
+19 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.43
+error 85075.6484375
+19 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 36017.95703125
+19 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 1423.8118896484375
+19 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 79169.5703125
+19 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 67320.0625
+19 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.61
+error 7861.17822265625
+20 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.73
+error 75600.6015625
+20 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 86420.453125
+20 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 37687.09375
+20 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 1709.9273681640625
+20 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.91
+error 83371.84375
+20 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 4.00
+error 70626.3671875
+20 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.56
+error 9345.359375
+21 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 78703.453125
+21 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 88492.6015625
+21 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 44493.91796875
+21 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 1575.22998046875
+21 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 91616.3671875
+21 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.91
+error 76664.3125
+21 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.55
+error 10336.828125
+22 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.76
+error 86029.4375
+22 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.42
+error 95023.265625
+22 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 46711.53515625
+22 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 2167.85791015625
+22 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 98798.578125
+22 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.88
+error 81748.40625
+22 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.58
+error 11670.2822265625
+23 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.73
+error 93142.59375
+23 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 99065.375
+23 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 58361.03125
+23 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.56
+error 2286.173583984375
+23 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 107321.0
+23 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 90325.6953125
+23 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.54
+error 13237.595703125
+24 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 89187.890625
+24 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 99073.5859375
+24 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 56953.46875
+24 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 2543.34912109375
+24 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 115782.1484375
+24 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 97250.875
+24 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.53
+error 14244.693359375
+25 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 103778.234375
+25 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 108215.6015625
+25 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 72292.6796875
+25 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 2477.5224609375
+25 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 123789.3828125
+25 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 104115.9296875
+25 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.69
+error 15835.6123046875
+26 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 98522.359375
+26 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 107277.0546875
+26 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 71317.734375
+26 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 3930.119873046875
+26 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 135405.03125
+26 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 112942.1796875
+26 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.55
+error 17789.40234375
+27 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 106784.71875
+27 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 110524.75
+27 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 75088.625
+27 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 3847.54541015625
+27 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 147625.421875
+27 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 123058.671875
+27 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.53
+error 20705.615234375
+28 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.75
+error 106064.734375
+28 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 110354.6328125
+28 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 83598.28125
+28 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 5401.7333984375
+28 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 153907.0
+28 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 131077.46875
+28 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.71
+error 24245.9921875
+29 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.74
+error 95432.6484375
+29 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.40
+error 101832.265625
+29 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.41
+error 78672.546875
+29 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 5570.0615234375
+29 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.85
+error 159445.1875
+29 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 136481.3125
+29 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.55
+error 29223.427734375
+30 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.76
+error 98666.7265625
+30 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 101923.5234375
+30 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 85183.953125
+30 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.39
+error 5837.28759765625
+30 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 165770.65625
+30 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 139759.234375
+30 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.57
+error 46100.6171875
+31 self_attn.q_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.72
+error 70387.5
+31 self_attn.k_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.42
+error 78564.0546875
+31 self_attn.v_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.56
+error 47413.453125
+31 self_attn.o_proj
+Quantizing ...
+torch.Size([4096, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 2.38
+error 7761.28564453125
+31 mlp.gate_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.86
+error 139463.78125
+31 mlp.up_proj
+Quantizing ...
+torch.Size([11008, 4096])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 3.87
+error 119133.1953125
+31 mlp.down_proj
+Quantizing ...
+torch.Size([4096, 11008])
+VQ scaling BS -1 @ 4b (log domain)
+Using Hessian-aware K-means True
+time 6.55
+error 90114.625
+923.831622838974
+wikitext2
+Evaluating ...
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+7.356093406677246
